@@ -1,0 +1,6 @@
+{
+  "name": "Loom Chat",
+  "description": "A ChatGPT-style AI workspace with streaming responses, web search citations, multimodal attachments, voice dictation, read-aloud speech, and custom personas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
